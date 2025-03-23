@@ -1,0 +1,8 @@
+# path: yolov5\data
+train: data\images\train
+val: data\images\val
+# test: dataset\images\test
+
+nc: 3  # Number of classes
+names: ["good_insulator", "broken_insulator", "flashover_damage"]
+                                                                                                                                  
